@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set VIRTUAL_ENV=D:\ProgrammingFile\foodZone-main\foodZone-main\env
+set VIRTUAL_ENV=E:\Django\foodZone-main\env
 
 if not defined PROMPT set PROMPT=$P$G
 
